@@ -2,7 +2,7 @@
 
 import unittest
 
-from core import *
+from sightdistance import *
 
 class CoreTests(unittest.TestCase):
     def test_mph_to_fps(self):

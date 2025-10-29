@@ -1,2 +1,5 @@
-viktor==14.8.0
-plotly
+# Core library has no external dependencies
+# The core sightdistance library only uses Python standard library modules
+
+# For VIKTOR app dependencies, see requirements-viktor.txt
+# For development dependencies, see requirements-dev.txt (if created)

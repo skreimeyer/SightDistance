@@ -5,7 +5,7 @@ from viktor import ViktorController
 from viktor.parametrization import ViktorParametrization, NumberField, OptionField, Image
 from viktor.views import PlotlyResult, PlotlyView, PlotlyAndDataResult, PlotlyAndDataView, DataGroup, DataItem, WebView, WebResult, ImageView, ImageResult
 
-import core
+import sightdistance as core
 
 def on_curve(params, **kwargs):
     if params.curve == 'True':
